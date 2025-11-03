@@ -2,7 +2,9 @@
   "required": true,
   "package": "com.lonevox.cardhunterscore.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "PlacementClientMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },
